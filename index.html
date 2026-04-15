@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For You ❤️</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial;
+      background: linear-gradient(to right, pink, lightcoral);
+      overflow: hidden;
+    }
+    h1 {
+      margin-top: 100px;
+    }
+    button {
+      padding: 12px 24px;
+      margin: 10px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Hey ❤️</h1>
+<p>I made this just for you...</p>
+<h2>Would you go out on a date with me? 😊</h2>
+
+<button onclick="yes()">Yes 😍</button>
+<button id="noBtn">No 😅</button>
+
+<script>
+function yes() {
+  alert("I knew you’d say yes 😌❤️");
+}
+
+const noBtn = document.getElementById("noBtn");
+
+noBtn.addEventListener("mouseover", () => {
+  const x = Math.random() * (window.innerWidth - 100);
+  const y = Math.random() * (window.innerHeight - 50);
+
+  noBtn.style.position = "absolute";
+  noBtn.style.left = x + "px";
+  noBtn.style.top = y + "px";
+});
+</script>
+
+</body>
+</html>
